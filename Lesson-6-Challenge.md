@@ -220,3 +220,11 @@ model7.compile(optimizer='Adadelta', loss='binary_crossentropy', metrics=[mean_i
 model7.summary()
 ```
 
+It did not make much of an improvement but seemed to be missing some information at a factor of 4.
+
+Epoch 00028: val_loss did not improve from 0.20376
+Epoch 00028: early stopping
+
+# Conclusion
+
+The best model was #6 Adadelta with 5,5 which ran faster (needed less epoches to stablize) and was more accurate, so that seemed to offer the best of all worlds.  It would be interesting to see if including a layer with a filter of 4 would overfit too much.
