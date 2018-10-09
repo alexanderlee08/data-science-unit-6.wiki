@@ -185,7 +185,7 @@ Epoch 00019: early stopping
 
 ## 6 Adadelta, 5,5 and a factor of 4 instead of 2 for the layers.
 
-Since Adadelta with a window of 5,5 found the optimization point faster than the other settings, I decided to see if it could still work while missing some of the inbetween layers
+Since Adadelta with a window of 5,5 found the optimization point faster (less epoches) than the other settings with more accuracy, I decided to see if it could still improve further with less layers.  I am not sure if this many layers are thorough or if it is overfitting.
 
 ```python
 # Build U-Net model
